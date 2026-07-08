@@ -31,14 +31,6 @@ nav {
 
 .dynamics-list time {
   display: block;
-  font-size: 0.875em;
-  color: rgba(0, 0, 0, 0.55);
-}
-
-@media (prefers-color-scheme: dark) {
-  .dynamics-list time {
-    color: rgba(255, 255, 255, 0.55);
-  }
 }
 
 @media print {
