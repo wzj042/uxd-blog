@@ -16,6 +16,31 @@ h3 {
   line-height: 1.2;
 }
 
+nav {
+  margin-top: 0.5em;
+}
+
+.dynamics-list {
+  padding-left: 0;
+  list-style: none;
+}
+
+.dynamics-list li {
+  margin-bottom: 1em;
+}
+
+.dynamics-list time {
+  display: block;
+  font-size: 0.875em;
+  color: rgba(0, 0, 0, 0.55);
+}
+
+@media (prefers-color-scheme: dark) {
+  .dynamics-list time {
+    color: rgba(255, 255, 255, 0.55);
+  }
+}
+
 @media print {
   body {
     max-width: none;
