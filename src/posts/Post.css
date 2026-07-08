@@ -7,36 +7,8 @@
   margin-bottom: 0.5em;
 }
 
-.timeline {
-  padding-left: 0;
-  list-style: none;
-  border-top: 1px solid;
-}
-
-.timeline li {
-  border-bottom: 1px solid;
-}
-
-.timeline button {
-  width: 100%;
-  padding: 0.75em 0;
-  font: inherit;
-  text-align: left;
-  background: none;
-  border: none;
-  cursor: pointer;
-  color: inherit;
-}
-
-.timeline button time {
-  display: inline-block;
-  min-width: 5.5em;
-  font-weight: 600;
-}
-
-.timeline li > p {
-  margin-top: 0;
-  padding-bottom: 0.75em;
+.post section > p {
+  margin-bottom: 1.25em;
 }
 
 .quiz {
