@@ -74,7 +74,17 @@
   border-bottom: 1px solid;
 }
 
+.post-list a {
+  font-size: 1.1em;
+  font-weight: 600;
+}
+
 .post-list time {
   display: block;
   font-size: 0.875em;
+}
+
+.post-list li > p {
+  margin: 0.25em 0 0;
+  font-size: 0.9em;
 }
