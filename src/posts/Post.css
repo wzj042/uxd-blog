@@ -1,0 +1,80 @@
+.post section {
+  margin-top: 2em;
+}
+
+.post h2 {
+  font-size: 1.25em;
+  margin-bottom: 0.5em;
+}
+
+.timeline {
+  padding-left: 0;
+  list-style: none;
+  border-top: 1px solid;
+}
+
+.timeline li {
+  border-bottom: 1px solid;
+}
+
+.timeline button {
+  width: 100%;
+  padding: 0.75em 0;
+  font: inherit;
+  text-align: left;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: inherit;
+}
+
+.timeline button time {
+  display: inline-block;
+  min-width: 5.5em;
+  font-weight: 600;
+}
+
+.timeline li > p {
+  margin-top: 0;
+  padding-bottom: 0.75em;
+}
+
+.quiz {
+  margin: 1.5em 0;
+  padding: 0;
+  border: none;
+}
+
+.quiz legend {
+  font-weight: 600;
+  margin-bottom: 0.5em;
+}
+
+.quiz label {
+  display: block;
+  margin: 0.25em 0;
+}
+
+.quiz .correct {
+  color: inherit;
+}
+
+.quiz .wrong {
+  color: inherit;
+}
+
+.post-list {
+  padding-left: 0;
+  list-style: none;
+  border-top: 1px solid;
+}
+
+.post-list li {
+  padding: 0.75em 0;
+  border-bottom: 1px solid;
+}
+
+.post-list time {
+  display: block;
+  font-size: 0.875em;
+}
