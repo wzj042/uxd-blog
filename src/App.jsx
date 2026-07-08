@@ -7,7 +7,7 @@ function App() {
   return (
     <article>
       <header>
-        <h1>UXD 笔记</h1>
+        <h1>网页 UXD 笔记</h1>
         <nav>
           <Link to="/dynamics">动态</Link>
         </nav>
