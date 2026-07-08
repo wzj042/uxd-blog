@@ -23,10 +23,12 @@ nav {
 .dynamics-list {
   padding-left: 0;
   list-style: none;
+  border-top: 1px solid;
 }
 
 .dynamics-list li {
-  margin-bottom: 1em;
+  padding: 0.75em 0;
+  border-bottom: 1px solid;
 }
 
 .dynamics-list time {
