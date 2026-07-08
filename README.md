@@ -22,4 +22,5 @@ npm run build
 
 ## 上游
 
-局域网 Gitea：`https://git.home.xqher.cn/xqh/uxd-blog.git`
+- 局域网 Gitea（origin）：`https://git.home.xqher.cn/xqh/uxd-blog.git`
+- GitHub（upstream）：`https://github.com/wzj042/uxd-blog.git`
